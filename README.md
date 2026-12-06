@@ -1,6 +1,6 @@
 # PhishGuard: AI-Powered Phishing URL, Email & Website Detection Platform
 
-PhishGuard is an advanced, production-grade cybersecurity platform designed to detect social engineering attacks, credential harvesting campaigns, typosquatted web assets, and forged emails.
+PhishGuard is an advanced, production-grade cybersecurity platform designed to detect social engineering attacks, fake websites, credential harvesting campaigns, typosquatted web assets, and forged emails.
 
 ---
 
